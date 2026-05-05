@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abdurasul Muxtorov | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-red">
+
+  <div class="scanlines"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAV -->
+  <nav class="pnav pnav--red">
+    <a href="index.html" class="pnav__back">← BACK</a>
+    <div class="pnav__logo">ABI<span>.AI</span></div>
+    <div class="pnav__num">02</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="phero phero--red">
+    <div class="phero__bg-grid phero__bg-grid--red"></div>
+    <div class="phero__particles" id="particles"></div>
+
+    <div class="phero__left">
+      <div class="phero__role reveal">JUNIOR DEVELOPER · AI ENTHUSIAST</div>
+      <h1 class="phero__name reveal delay-1">
+        <span class="phero__name-line1">ABDURASUL</span>
+        <span class="phero__name-line2">MUXTO<span class="accent-red">ROV</span></span>
+      </h1>
+      <p class="phero__desc reveal delay-2">
+        Talaba dasturchi · Sun'iy intellektga oshiq · Kelajak quruvchi
+      </p>
+      <div class="phero__btns reveal delay-3">
+        <a href="#projects" class="btn btn--red">Proyektlar</a>
+        <a href="#contact" class="btn btn--outline-red">Aloqa</a>
+      </div>
+    </div>
+
+    <div class="phero__right reveal delay-2">
+      <div class="phero__avatar-wrap">
+        <div class="avatar-ring avatar-ring--1 red-ring"></div>
+        <div class="avatar-ring avatar-ring--2 red-ring"></div>
+        <div class="avatar-ring avatar-ring--3 red-ring"></div>
+        <div class="avatar-core red-core">
+          <span>아비</span>
+          <div class="avatar-scan red-scan"></div>
+        </div>
+        <div class="avatar-orbit" id="orbitRed">
+          <div class="orbit-dot orbit-dot--red" style="--deg:0deg"><span>AI</span></div>
+          <div class="orbit-dot orbit-dot--red" style="--deg:72deg"><span>PY</span></div>
+          <div class="orbit-dot orbit-dot--red" style="--deg:144deg"><span>3D</span></div>
+          <div class="orbit-dot orbit-dot--red" style="--deg:216deg"><span>RU</span></div>
+          <div class="orbit-dot orbit-dot--red" style="--deg:288deg"><span>KO</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="pskills pskills--red" id="skills">
+    <div class="section-label red-label">// SKILLS</div>
+    <h2 class="section-title reveal">Ko'nikmalar</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card skill-card--red reveal">
+        <div class="skill-card__icon">🧠</div>
+        <div class="skill-card__name">AI / Machine Learning</div>
+        <div class="skill-card__bar"><div class="bar-fill bar-fill--red" style="--pct:80%"></div></div>
+        <div class="skill-card__pct">80%</div>
+      </div>
+      <div class="skill-card skill-card--red reveal delay-1">
+        <div class="skill-card__icon">🐍</div>
+        <div class="skill-card__name">Python & Django</div>
+        <div class="skill-card__bar"><div class="bar-fill bar-fill--red" style="--pct:78%"></div></div>
+        <div class="skill-card__pct">78%</div>
+      </div>
+      <div class="skill-card skill-card--red reveal delay-2">
+        <div class="skill-card__icon">🎨</div>
+        <div class="skill-card__name">Blender 3D</div>
+        <div class="skill-card__bar"><div class="bar-fill bar-fill--red" style="--pct:72%"></div></div>
+        <div class="skill-card__pct">72%</div>
+      </div>
+      <div class="skill-card skill-card--red reveal delay-3">
+        <div class="skill-card__icon">🌐</div>
+        <div class="skill-card__name">HTML · CSS · JS</div>
+        <div class="skill-card__bar"><div class="bar-fill bar-fill--red" style="--pct:75%"></div></div>
+        <div class="skill-card__pct">75%</div>
+      </div>
+      <div class="skill-card skill-card--red reveal delay-1">
+        <div class="skill-card__icon">🇷🇺</div>
+        <div class="skill-card__name">Russian C1</div>
+        <div class="skill-card__bar"><div class="bar-fill bar-fill--red" style="--pct:88%"></div></div>
+        <div class="skill-card__pct">C1</div>
+      </div>
+      <div class="skill-card skill-card--red reveal delay-2">
+        <div class="skill-card__icon">🇰🇷</div>
+        <div class="skill-card__name">Korean TOPIK 3</div>
+        <div class="skill-card__bar"><div class="bar-fill bar-fill--red" style="--pct:65%"></div></div>
+        <div class="skill-card__pct">TOPIK 3</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="pprojects pprojects--red" id="projects">
+    <div class="section-label red-label">// PROJECTS</div>
+    <h2 class="section-title reveal">Proyektlar</h2>
+
+    <div class="projects-grid">
+      <div class="proj-card proj-card--red reveal">
+        <div class="proj-card__num">01</div>
+        <div class="proj-card__glow proj-card__glow--red"></div>
+        <h3 class="proj-card__title">Real-Time Work Pay Calculator</h3>
+        <p class="proj-card__desc">Ish vaqtini real vaqt rejimida hisoblash tizimi — soatlik to'lov, bonus va soliqlarni avtomatik hisoblab beradi.</p>
+        <div class="proj-card__stack proj-card__stack--red">
+          <span>Python</span><span>Django</span><span>WebSocket</span>
+        </div>
+        <div class="proj-card__arrow">↗</div>
+      </div>
+
+      <div class="proj-card proj-card--red reveal delay-1">
+        <div class="proj-card__num">02</div>
+        <div class="proj-card__glow proj-card__glow--red"></div>
+        <h3 class="proj-card__title">JetCharter — Plane Booking</h3>
+        <p class="proj-card__desc">Xususiy samolyot ijarasi uchun bron qilish xizmati — marshrut tanlash, narx hisoblash va to'lov tizimi.</p>
+        <div class="proj-card__stack proj-card__stack--red">
+          <span>Django</span><span>PostgreSQL</span><span>Stripe</span>
+        </div>
+        <div class="proj-card__arrow">↗</div>
+      </div>
+
+      <div class="proj-card proj-card--red reveal delay-2">
+        <div class="proj-card__num">03</div>
+        <div class="proj-card__glow proj-card__glow--red"></div>
+        <h3 class="proj-card__title">AI Research Projects</h3>
+        <p class="proj-card__desc">Sun'iy intellekt yo'nalishida turli tajriba va tadqiqot loyihalari — NLP, computer vision va generativ AI.</p>
+        <div class="proj-card__stack proj-card__stack--red">
+          <span>Python</span><span>PyTorch</span><span>OpenAI API</span>
+        </div>
+        <div class="proj-card__arrow">↗</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="pabout pabout--red" id="about">
+    <div class="section-label red-label">// ABOUT</div>
+    <div class="about-inner">
+      <div class="about-text reveal">
+        <h2>Men haqimda</h2>
+        <p>Men — kelajakni bugundan qurayotgan dasturchi. Sun'iy intellekt menga nafaqat texnologiya, balki dunyoni o'zgartirishning eng kuchli vositasi sifatida ko'rinadi. Har bir proyektda AI elementlarini qo'llashga intilaman.</p>
+        <p>JetCharter kabi murakkab loyihalarni amalga oshirish tajribam bor. Rus va koreys tillarini bilishim menga keng doiradagi hamkorlar bilan ishlash imkonini beradi.</p>
+      </div>
+      <div class="about-stats reveal delay-2">
+        <div class="stat-item">
+          <div class="stat-num red-glow-text">3+</div>
+          <div class="stat-label">Proyektlar</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num red-glow-text">5+</div>
+          <div class="stat-label">Texnologiyalar</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num red-glow-text">2</div>
+          <div class="stat-label">Til sertifikati</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num red-glow-text">AI</div>
+          <div class="stat-label">Ixtisoslik</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="pcontact pcontact--red" id="contact">
+    <div class="section-label red-label">// CONTACT</div>
+    <h2 class="section-title reveal">Aloqa</h2>
+    <div class="contact-inner">
+      <div class="contact-item reveal">
+        <span class="contact-icon red-icon">✉</span>
+        <span>abdurasul@email.com</span>
+      </div>
+      <div class="contact-item reveal delay-1">
+        <span class="contact-icon red-icon">📱</span>
+        <span>@abdurasul_ai</span>
+      </div>
+      <div class="contact-item reveal delay-2">
+        <span class="contact-icon red-icon">🌐</span>
+        <span>github.com/abdurasul</span>
+      </div>
+    </div>
+    <a href="index.html" class="back-home-btn btn--red">← BOSH SAHIFA</a>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

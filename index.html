@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Dual Devs</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <div class="split-container" id="splitContainer">
+
+    <!-- LEFT - RED - Abdurasul -->
+    <div class="panel panel--red" id="panelRed" onclick="window.location.href='red.html'">
+      <div class="panel__bg panel__bg--red"></div>
+      <div class="panel__noise"></div>
+
+      <div class="panel__number">02</div>
+
+      <div class="panel__content">
+        <div class="panel__tag">JUNIOR DEV · AI ENTHUSIAST</div>
+        <h2 class="panel__name">ABDURASUL<br/><span>MUXTOROV</span></h2>
+        <div class="panel__divider"></div>
+        <div class="panel__skills-preview">
+          <span>Python</span><span>Django</span><span>AI/ML</span>
+        </div>
+        <div class="panel__cta">ENTER <span class="arrow">→</span></div>
+      </div>
+
+      <div class="panel__deco panel__deco--red">
+        <div class="geo-line"></div>
+        <div class="geo-line geo-line--2"></div>
+        <div class="geo-circle"></div>
+      </div>
+
+      <div class="panel__lightning panel__lightning--red">
+        <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="60,0 30,90 55,90 20,200" stroke="#ff3030" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- CENTER DIVIDER -->
+    <div class="split-divider" id="splitDivider">
+      <div class="divider-line"></div>
+      <div class="divider-zigzag">
+        <svg viewBox="0 0 40 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <polyline points="20,0 5,20 30,40 5,60 30,80 5,100 20,120" stroke="#fff" stroke-width="2.5" fill="none"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RIGHT - BLUE - Akbarshoh -->
+    <div class="panel panel--blue" id="panelBlue" onclick="window.location.href='blue.html'">
+      <div class="panel__bg panel__bg--blue"></div>
+      <div class="panel__noise"></div>
+
+      <div class="panel__number">01</div>
+
+      <div class="panel__content">
+        <div class="panel__tag">MIDDLE FULL STACK · CREATIVE</div>
+        <h2 class="panel__name">AKBARSHOH<br/><span>SHUKIRILLAYEV</span></h2>
+        <div class="panel__divider"></div>
+        <div class="panel__skills-preview">
+          <span>Python</span><span>Django</span><span>Blender</span>
+        </div>
+        <div class="panel__cta">ENTER <span class="arrow">→</span></div>
+      </div>
+
+      <div class="panel__deco panel__deco--blue">
+        <div class="geo-line"></div>
+        <div class="geo-line geo-line--2"></div>
+        <div class="geo-circle"></div>
+      </div>
+
+      <div class="panel__lightning panel__lightning--blue">
+        <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="40,0 70,90 45,90 80,200" stroke="#00aaff" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scanline overlay -->
+  <div class="scanlines"></div>
+
+  <!-- Cursor follower -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
